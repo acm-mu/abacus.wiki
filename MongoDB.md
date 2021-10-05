@@ -1,7 +1,7 @@
 Abacus uses React for the local database (used when testing on a personal machine)
 
-Where can I find it?
+## Where can I find it?
 MongoDB is found in 
 
-What are some important files to understand?
+## What are some important files to understand?
 backend/src/services/mongo.ts shows the structure of the database,backend/src/services/database.ts shows the high level constructors that create the database.
