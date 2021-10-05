@@ -4,4 +4,4 @@ Abacus uses React for the local database (used when testing on a personal machin
 MongoDB is found in 
 
 ## What are some important files to understand?
-backend/src/services/mongo.ts shows the structure of the database,backend/src/services/database.ts shows the high level constructors that create the database.
+`backend/src/services/mongo.ts` shows the structure of the calls we use to access the database. `backend/src/services/database.ts` shows the high level constructors that create the database.
