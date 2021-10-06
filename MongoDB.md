@@ -1,4 +1,4 @@
-Abacus uses React for the local database (used when testing on a personal machine)
+Abacus uses MongoDB for the local database (used when testing on a personal machine)
 
 ## Where can I find it?
 MongoDB is found in 
